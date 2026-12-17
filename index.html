@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>تسليم الخطبة الإقناعية</title>
+<meta name="claude:search" content="صفحة تسليم لطلاب الصف الثاني الإعدادي في مسابقة الخطبة الإقناعية. يكتب الطالب اسمه وخطبته ويراجعها بقائمة أسئلة، ثم يرسلها إلى أستاذ اللغة العربية عبر واتساب مع صورة الورقة المكتوبة بخط اليد. تشبه نموذج تسليم مدرسي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ea;--surface:#fffdf8;--ink:#143a36;--muted:#5b6f6b;--line:#d9d2bd;--teal:#0f4c47;--teal-ink:#fffdf8;--gold:#b8892b;--gold-soft:#f1e4bf;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d2623;--surface:#143531;--ink:#efe9d6;--muted:#a3b8b3;--line:#2c524d;--teal:#d9b25a;--teal-ink:#0d2623;--gold:#d9b25a;--gold-soft:#3a3320}}
+:root[data-theme="dark"]{--bg:#0d2623;--surface:#143531;--ink:#efe9d6;--muted:#a3b8b3;--line:#2c524d;--teal:#d9b25a;--teal-ink:#0d2623;--gold:#d9b25a;--gold-soft:#3a3320}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.8 "Noto Naskh Arabic",Tahoma,serif}
+h1,h2,.btn{font-family:"Reem Kufi","Noto Naskh Arabic",Tahoma,sans-serif}
+header{background:var(--teal);color:var(--teal-ink);padding:22px 20px}
+header h1{margin:0;font-size:26px}
+header p{margin:2px 0 0;opacity:.85;font-size:15px}
+main{max-width:720px;margin:0 auto;padding:20px;display:grid;gap:16px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+h2{margin:0 0 8px;font-size:19px}
+ol,ul{margin:0;padding-inline-start:22px}
+.note{background:var(--gold-soft);border:1px solid var(--gold);border-radius:8px;padding:10px 14px;margin-top:12px}
+label{display:block;font-size:14px;color:var(--muted);margin-top:10px}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:280px;resize:vertical;line-height:1.9}
+input:focus,textarea:focus,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.chk label{display:flex;gap:8px;align-items:flex-start;color:var(--ink);font-size:16px;margin-top:4px}
+.chk input{margin-top:9px;width:18px;height:18px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{border:0;background:var(--teal);color:var(--teal-ink);padding:12px 22px;border-radius:8px;font-size:17px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+#msg{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>تسليم الخطبة الإقناعية</h1>
+<p>مدرسة محمد حسن الزيات للتعليم الأساسي – قسم اللغة العربية – الصف الثاني الإعدادي</p>
+</header>
+<main>
+<section>
+<h2>خطوات التسليم</h2>
+<ol>
+<li>اكتب خطبتك على ورقة <b>بخط يدك</b> وبأسلوبك الخاص.</li>
+<li>صوّر الورقة بوضوح.</li>
+<li>اكتب بياناتك وانسخ نص خطبتك في الأسفل.</li>
+<li>اضغط «إرسال»، ثم أرفق صورة الورقة في محادثة واتساب قبل الإرسال.</li>
+</ol>
+<div class="note">آخر موعد للتسليم: الخميس 17/12/2026.</div>
+</section>
+<section>
+<h2>بياناتك وخطبتك</h2>
+<label for="name">الاسم</label>
+<input type="text" id="name" autocomplete="off">
+<label for="cls">الفصل</label>
+<input type="text" id="cls" autocomplete="off">
+<label for="title">عنوان الخطبة</label>
+<input type="text" id="title" autocomplete="off">
+<label for="text">نص الخطبة</label>
+<textarea id="text"></textarea>
+</section>
+<section class="chk">
+<h2>راجع خطبتك قبل التسليم</h2>
+<label><input type="checkbox">هل عبّرت عن موقف واضح؟</label>
+<label><input type="checkbox">هل دعمت موقفك بالحجج والأدلة؟</label>
+<label><input type="checkbox">هل المقدمة جذابة والخاتمة مؤثرة؟</label>
+<label><input type="checkbox">هل أفكارك مترابطة ومرتبة؟</label>
+<label><input type="checkbox">هل لغتك سليمة والتراكيب والإملاء صحيحة؟</label>
+<label><input type="checkbox">هل كتبت بأسلوبك الخاص؟</label>
+</section>
+<section>
+<div class="row">
+<a class="btn" id="send" href="#" target="_blank" rel="noopener">إرسال إلى الأستاذ عبر واتساب</a>
+<button class="btn alt" id="copy" type="button">نسخ الرسالة</button>
+<span id="msg" role="status"></span>
+</div>
+<p style="color:var(--muted);font-size:14px;margin:12px 0 0">لا تُحفظ خطبتك في هذه الصفحة، وإنما تُرسل من جهازك إلى الأستاذ مباشرة.</p>
+</section>
+</main>
+<script>
+(function(){
+var NUM="201060652695",$=function(i){return document.getElementById(i)};
+function body(){
+return "خطبة إقناعية\nالاسم: "+$("name").value.trim()+"\nالفصل: "+$("cls").value.trim()+"\nالعنوان: "+$("title").value.trim()+"\n\nنص الخطبة:\n"+$("text").value.trim()+"\n\n(صورة الورقة بخط اليد مرفقة)";
+}
+function ready(){return $("name").value.trim()&&$("text").value.trim()}
+function say(m){$("msg").textContent=m;setTimeout(function(){$("msg").textContent=""},3000)}
+$("send").addEventListener("click",function(e){
+if(!ready()){e.preventDefault();say("اكتب اسمك ونص الخطبة أولًا");return}
+this.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(body());
+});
+$("copy").addEventListener("click",function(){
+if(!ready()){say("اكتب اسمك ونص الخطبة أولًا");return}
+var t=document.createElement("textarea");t.value=body();document.body.appendChild(t);t.select();
+var ok=false;try{ok=document.execCommand("copy")}catch(e){}
+document.body.removeChild(t);
+if(!ok){try{navigator.clipboard.writeText(body());ok=true}catch(e){}}
+say(ok?"تم النسخ":"تعذّر النسخ");
+});
+})();
+</script>
+</body>
+</html>
